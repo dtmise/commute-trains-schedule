@@ -1,0 +1,13 @@
+I need to write Android application for schedule of commute trains.
+
+The technologies that should be used: language Kotlin, library Kotlin Multiplatform, library Jetpack Compose.
+
+The architecture should be strictly Model-View-Intent with clear layers separations.
+
+I need main view, where you can select from and to locations, and where you can list the nearest commute trains of bookmarked routes.
+
+After selecting from and to locations there should route's schedule view.
+
+In route's schedule view there is scrollable list of records (boarding time, arrival time), the nearest time should be in the center, to the up should be departed trains, to the down forecoming trains.
+
+Write me clean Model-View-Intent architecture: list of files, digram of layers (composing node->View->Model->...->Service->Repository->..., correct me if I am wrong with architecture), diagram of state-flow, diagram of event-flow.
