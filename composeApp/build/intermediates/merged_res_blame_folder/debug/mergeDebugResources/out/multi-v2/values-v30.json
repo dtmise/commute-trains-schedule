@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.commuter.composeApp-mergeDebugResources-38:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/cnaydanov/.gradle/caches/8.14.3/transforms/1c7b2bacceafc8d73a4a7e0b8b03278d/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
